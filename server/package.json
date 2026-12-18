@@ -1,0 +1,2 @@
+{"name":"roboforge-mcp","private":true,"type":"module","scripts":{"start":"tsx index.ts","test":"tsx test.ts"},
+"dependencies":{"@modelcontextprotocol/sdk":"1.17.0","tsx":"4.19.2","zod":"3.25.76"}}
